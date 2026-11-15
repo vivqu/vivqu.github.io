@@ -26,7 +26,7 @@ So many of the best things that exist today are here because one person loved it
 <blockquote class="twitter-tweet tw-align-center"><p lang="en" dir="ltr">As you become an adult, you realize that things around you weren&#39;t just always there; people made them happen. But only recently have I started to internalize how much tenacity *everything* requires. That hotel, that park, that railway. The world is a museum of passion projects.</p>&mdash; John Collison (@collision) <a href="https://x.com/collision/status/1529452415346302976?ref_src=twsrc%5Etfw">May 25, 2022</a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 </div>
 
-There's still no certainty about where the rapid development of AI will take us. One wonderful outcome from all this pell-mell could be giving us back more time from the improved productivity. Liberated from work, we might fill our leisure time with creativity and making things. But as Julie Zhou [writes](https://lg.substack.com/p/a-bird-wall-a-talking-rotary-phone), it can feel like this is frivolous:
+There's still no certainty about where the rapid development of AI will take us. One wonderful outcome from all this pell-mell could be giving us back more time from the improved productivity. Liberated from work, we might fill our leisure time with creativity and making things. But as Julie Zhuo [writes](https://lg.substack.com/p/a-bird-wall-a-talking-rotary-phone), it can feel like this is frivolous:
 
 > Leisure, to many, is not a “good” reason for AI, especially when the stakes seem to center around whether you’ll be a part of the permanent underclass or who will win in global geopolitics or whether there is a 10% chance the human race will be destroyed.
 >
