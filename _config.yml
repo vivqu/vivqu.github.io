@@ -11,6 +11,7 @@ author:
 plugins:
   - jekyll-feed
   - jekyll-last-modified-at
+  - jekyll-redirect-from
 
 plugin_dir: '_plugins'
 

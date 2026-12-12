@@ -1,4 +1,7 @@
 ---
+redirect_from:
+  - /blog/2025/12/14/holiday-book-list/
+  - /blog/2023/12/15/holiday-book-list/
 title: "An ongoing list of great books"
 subtitle: "My holiday book picks over the years"
 published: true
