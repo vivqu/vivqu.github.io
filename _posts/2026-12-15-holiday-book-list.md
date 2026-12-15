@@ -9,15 +9,18 @@ source: false
 seo_description: "friends annual-book-gift"
 tags: reading
 image: assets/img/posts/holiday-book-list/book-gift-vivian.png
-read_time: 2 min
+read_time: 11 min
 ---
 
 Every year, I choose the best books I've read and send a copy to 
 loved ones to support my favorite authors and bookstores. It's a really
-fun annual gift-giving tradition. You can read more about what's involved [here](/blog/2023/01/16/holiday-books/).
+fun annual gift-giving tradition. 
+
+You can read more about what's involved [here](/blog/2023/01/16/holiday-books/).
 
 This is a list of the books I've recommended since starting the tradition. Check out the detailed reviews below!
-- 2025: [Perfection](https://amzn.to/4afKUBs) by Vincenzo Latronico & [The Raven Scholar](https://amzn.to/495NR6p) by Antonia Hodgson ([review]())
+- 2026: [There Is No Antimemetics Division](https://link.amazon/B0hiroS2T) by qntm & [Everything is Tuberculosis](https://link.amazon/B0aaLLQ1C) by John Green ([review](#there-is-no-antimemetics-division--everything-is-tuberculosis))
+- 2025: [Perfection](https://amzn.to/4afKUBs) by Vincenzo Latronico & [The Raven Scholar](https://amzn.to/495NR6p) by Antonia Hodgson ([review](#perfection--the-raven-scholar))
 - 2024: [Shark Heart: A Love Story](https://amzn.to/4afFiXU) by Emily Habeck ([review](#shark-heart-by-emily-habeck))
 - 2023: [Other Minds: The Octopus, the Sea, and the Deep Origins of Consciousness](https://amzn.to/4aaRUiV) by Peter Godfrey-Smith ([review](#other-minds-by-peter-godfrey-smith))
 - 2022: [Blood, Sweat, and Chrome: The Wild & True Story of Mad Max: Fury Road](https://amzn.to/48Eowk0) by Kyle Buchanan ([review](#blood-sweat-and-chrome-by-kyle-buchanan))
@@ -36,19 +39,48 @@ This is a list of the books I've recommended since starting the tradition. Check
 
 # Book Reviews
 
+## There Is No Antimemetics Division & Everything is Tuberculosis
+
+<u>Year</u>: 2026<br />
+<u>Genre</u>: Science Fiction and Nonfiction<br /><br />
+
+![tinad-everything-is-tuberculosis-book](/assets/img/posts/holiday-book-list/tinad-everything-is-tuberculosis.png)
+<br />
+
+**[There Is No Antimemetics Division](https://link.amazon/B0hiroS2T)** _by qntm_: Originally the first stories about Antimemetics were published to the collaborative world-building forum [SCP Foundation](https://scp-wiki.wikidot.com/) in 2008. The first version of a standalone novel was then self-published in 2021, and the current novel is a new traditionally-published rewritten version released in November 2025. I was never a reader of SCP and only casually watched my husband play [Control](https://en.wikipedia.org/wiki/Control_(video_game)), a video game also heavily inspired by SCP lore, so I went into reading this story basically blind. 
+
+I can’t comment on the [history](https://www.ragman.net/musings/antimemetics/) and [sacrifices](https://qntm.org/publ) qntm made when transforming TINAD from its original context to bring it to a broader mainstream audience. Learning about the journey the book underwent to get to its current form has been almost as interesting as reading the story itself. The parallels between the copyright decisions to edit out the SCP context, in the process wiping out a rich history and ties to an existing community of beloved fans, and the terrifying power of antimemes with their devastating in-universe consequences has been… on the nose, to say the least. 
+
+But wow, I’m so happy that this story broke out of its containment from the niche SCP community because it gave me the opportunity to experience it. I’ve never had the heavy feeling of dread and creeping cosmic terror while reading a book before. Horror is not my thing because I’m usually too much of a scaredy-cat to enjoy it (although in a series of out-of-character choices, I did read several grotesque body-horror books this year: [The Starving Saints](https://link.amazon/B07TTNCex) and [Works of Vermin](https://link.amazon/B0iFg2zLw)). But I think everyone should make an exception for TINAD, even horror haters like me, because the storytelling is superb. The narrative has such propulsive energy and drops you straight into the action from the beginning. I read the entire book in one sitting, breathless and tense, unable to tear myself away until I reached its very satisfying conclusion.
+
+> I want to say it was dumb luck,” he says. “I want to say that […] it was instinct, it was muscle memory. It was my first day, and I got lucky as hell… I want to say those things, but I’m sitting here, and turning those statements over, and none of them would be true, would they?
+
+<br />
+**[Everything is Tuberculosis](https://link.amazon/B0aaLLQ1C)** _by John Green_: My second choice for best book is a very different read. I think the hallmark of an excellent nonfiction book is how many interesting facts you can learn from it. The best ones can change your worldview entirely. And boy, does John Green’s book live up to this standard. The title gives away the central thesis of the book—everything really is tuberculosis!
+
+Why do we all understand in movies and TV shows that coughing up blood is a sign of sickness? Because its a symptom of tuberculosis. Why are beauty standards centered around pale complexion, big sunken eyes, and a waifish figure? Tuberculosis. Where did the concept of the tragic, romantic genius struck down too early by death originate from? Tuberculosis. 
+
+Everyone should read this book, but especially people who have grown up in rich countries like the United States and UK, where tuberculosis is a low-level threat and there is ready access to treatment. The history and current impacts of TB is easy to forget or ignore when it’s not affecting your daily life. As Green explains in this [great interview](https://99percentinvisible.org/episode/623-everything-is-tuberculosis-john-green/transcript/?googsrc=ai-uk) on the 99% Invisible podcast, tuberculosis has caused **one in seven deaths** in the history of all 120 billion people who have ever lived.
+
+<iframe allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" frameborder="0" height="175" style="width:100%;max-width:660px;overflow:hidden;border-radius:10px;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.podcasts.apple.com/us/podcast/everything-is-tuberculosis/id394775318?i=1000695605705"></iframe>
+
+<br />
+
 ## Perfection & The Raven Scholar
 
 <u>Year</u>: 2025<br />
 <u>Genre</u>: Literary Fiction and Fantasy<br /><br />
 
+![perfection-raven-scholar-book](/assets/img/posts/holiday-book-list/perfection-raven-scholar.png)
+<br />
+
 **[Perfection](https://amzn.to/4afKUBs)** _by Vincenzo Latronico_: From the very first page, Perfection doesn’t pull any of its punches. The story follows an expat couple, Anna and Tom, who are living the picture-perfect millennial aesthetic in a tasteful Berlin loft filled with warm wood tones and monstera plants. It’s a simultaneously empathetic and deeply scathing commentary on self-perception, consumption, authenticity, and existential meaning. And besides the obvious parallels to my own life (as expats living in London), I also got the one-two punch of following the book up with news articles on the same themes of unthinking, bourgeoisie gentrification by digital nomads in [Mexico City](https://www.nytimes.com/2025/09/08/dining/mexico-city-food-restaurants.html) and [Lisbon](https://www.theguardian.com/world/2025/jul/27/lisbon-portugal-digital-nomads-foreign-remote-workers-integration). This might not be everyone’s cup of tea, but I loved it.
 
 > Sunlight floods the room from the bay window, reflects off the wide, honey-colored floorboards, and casts an emerald glow over the perforate leaves of a monstera shaped like a cloud. Its stems brush the back of a Scandinavian armchair, an open magazine left face down on the seat. The red of that magazine cover, the plant’s brilliant green, the petrol blue of the upholstery, and the pale ochre floor stand out against the white walls, their chalky tone picked up again in the pale rug that just creeps into the frame.
 
+<br />
 **[The Raven Scholar](https://amzn.to/495NR6p)** _by Antonia Hodgson_: One sure sign of a book-of-the-year contender is if it immediately grabs and holds my attention hostage. The Raven Scholar begins with a stunning (most “magnificent”) opening. Once I finished chapter three, I was done for—the opening hook of the book is so compelling that I genuinely could not put the book down again until I was finished. Hodgson draws on her background writing historical mystery fiction to create a complex many-layered whodunit story. The fantasy world-building is so different and interesting, clearly inspired by Asian legends but so well-crafted that it doesn’t feel manufactured at all. I can’t say much more without spoilers, go read it!
 
-<br />
-![perfection-raven-scholar-book](/assets/img/posts/holiday-book-list/perfection-raven-scholar.png)
 <br />
 
 ## Shark Heart by Emily Habeck
@@ -151,4 +183,4 @@ The story is snappy, fun, and darkly humorous, featuring the eponymous "Murderbo
 
 <hr class="section-divider" />
 
-<footer>This article was last updated on 12/13/2025. It was first written on 12/15/2023.</footer>
+<footer>This article was last updated on 12/15/2026. It was first written on 12/15/2023.</footer>
