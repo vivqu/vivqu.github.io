@@ -9,6 +9,8 @@ image: assets/img/posts/dead-reckoning/turner-ship.jpg
 read_time: 14 min
 ---
 
+> **Update (December 2026):** The reading graph described in this post has now been deprecated. The links to the live version below no longer show the graph, but the post is left as written.
+
 <img class="banner-image" src="/assets/img/posts/dead-reckoning/turner-ship.jpg" />
 <em>"Snow Storm" by J.M. Turner (from <a href="https://www.tate.org.uk/art/artworks/turner-snow-storm-steam-boat-off-a-harbours-mouth-n00530" target="_blank">Tate Collection</a>)</em>
 <br />
@@ -235,4 +237,4 @@ But besides the learnings, it's also just fun to play around with my cool little
 
 <hr class="section-divider" />
 
-<footer>This article was last updated on 06/13/2026. v2 is 3,183 words and took 7.25 hours to write and edit.</footer>
+<footer>This article was last updated on 12/28/2026. v2 is 3,183 words and took 7.25 hours to write and edit.</footer>
