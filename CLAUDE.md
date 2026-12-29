@@ -47,7 +47,7 @@ Body text, lists, and **bold** all render as markdown.
 </details>
 ```
 
-**Image paginator**: a click-through set of images with captions, prev/next buttons, a counter, arrow keys (when focused), and swipe. Styles are `.paginator` in `assets/styles/post-styles.scss`; behavior is `assets/js/paginator.js`. Add the script tag once per post, after the last paginator. Each `<figure>` is one slide; keep the HTML unindented so kramdown does not treat it as a code block. The frame is a fixed 7:4 box and images scale to fill it (`object-fit: cover`), so use images close to that shape or expect slight edge cropping.
+**Image paginator**: a click-through set of images with captions, prev/next buttons, a counter, arrow keys (when focused), and swipe. Styles are `.paginator` in `assets/styles/post-styles.scss`; behavior is `assets/js/paginator.js`. Add the script tag once per post, after the last paginator. Each `<figure>` is one slide; keep the HTML unindented so kramdown does not treat it as a code block. The frame defaults to a 7:4 box and images scale to fill it (`object-fit: cover`). For images of a different shape, set the ratio on the container, e.g. `style="--paginator-ratio: 11 / 7;"`, so they are not cropped.
 
 ```html
 <div class="paginator" tabindex="0">

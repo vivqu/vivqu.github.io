@@ -148,15 +148,20 @@ hr {
   margin-block-end: 4em;
 }
 
-blockquote.tiktok-embed {
-  border-left-width: 0px;
-}
-
 blockquote:not(.instagram-media) {
   margin-block-start: 2em;
   margin-block-end: 2em;
   margin-left: 20px;
   margin-right: 20px;
+}
+
+// TikTok's embed.js shrinks the blockquote to the player's width (325px when
+// it shows the "Watch on TikTok" card), so let its own auto margins center it.
+// Must come after the rule above: both have the same specificity.
+blockquote.tiktok-embed {
+  border-left-width: 0px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 img[alt="maps-notification"] {
@@ -357,10 +362,12 @@ details.vision-doc {
     display: block;
   }
 
+  // Frame shape. Override per post with style="--paginator-ratio: W / H" on
+  // the .paginator element to match images that are not close to 7:4.
   img {
     display: block;
     width: 100%;
-    aspect-ratio: 7 / 4;
+    aspect-ratio: var(--paginator-ratio, 7 / 4);
     object-fit: cover;
     border: 1px solid $post-table-border-color;
     border-radius: 4px;

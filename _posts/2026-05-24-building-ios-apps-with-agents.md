@@ -1,5 +1,5 @@
 ---
-title: "Building iOS Apps with Agents"
+title: "Building iOS apps with agents"
 subtitle: "Vibe-coding mobile apps by closing the loop"
 published: true
 best_of: true
